@@ -1,0 +1,3 @@
+HF_PATH2|repo=Jessedbrown/asolaria|revision=040aa5f1090757819145613aecdfe97b3c146e10|path=colour/vendor/follow/colors/DOUBLE-RAINBOW-OIL-3174.gguf|bytes=3174|sha256=1b7f4097aef8ddbe603beb7cdf8f07c304147cefc99cb7d03ced925a550ea4ed|leaves_bytes=4764|paid_bytes=4807|bpc_exact=38456/3174|restore=EXACT|scope=MODEL_FILE_RECOVERY_NOT_INFERENCE
+HF_PATH2|repo=Jessedbrown/asolaria-aether|revision=a4b1c6c7b86d82b03ff353946cbb397c45f21595|path=colour/vendor/follow/colors/DOUBLE-RAINBOW-OIL-3174.gguf|bytes=3174|sha256=1b7f4097aef8ddbe603beb7cdf8f07c304147cefc99cb7d03ced925a550ea4ed|leaves_bytes=4764|paid_bytes=4807|bpc_exact=38456/3174|restore=EXACT|scope=MODEL_FILE_RECOVERY_NOT_INFERENCE
+MYTHOS_REVERSE_PASS|source=ORIGINAL_GGUF|scope=TRIT_STATE_NOT_WIKIPEDIA|json=0
