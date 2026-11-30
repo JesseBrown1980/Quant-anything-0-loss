@@ -22,3 +22,33 @@ All scores count bytes of actual archives, not an address to retained data. BPC 
 ## Outstanding scope
 
 [Full 20-leaf public 10 GB GitRAM benchmark](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46340956447) is in progress at the source stage; no full-corpus score. The dated public dump may not match the historical 10 GB source. [Original P-NP README](https://github.com/JesseBrown1980/P-NP/blob/f4c73fb630c38fc05628be2e6ff7a78643167867/README.md) defines the native source-bound continuous causal coder, 40 reversible transformations, independent fabric, and verification policy. The new predictive adapter is a separate research experiment; no arbitrary-source predictive win or GNN forward parity is claimed here. The existing original legacy Crown source has float initializers and is not newly native-certified by these measurements.
+
+## Larger Wikipedia benchmark: individually verified completed cells
+
+[Hosted run 46338579814](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46338579814). All listed cells report exact restoration with paid FNL1 framing. This is an individually verified snapshot, not a completed global fan-in. The enwik8 and 10 MB enwik9-prefix arm rosters are complete; the 1 GB enwik9 roster remains partial (Crown still running and two download failures at extraction).
+
+| Corpus | Archive | Bytes | BPC |
+|---|---|---:|---:|
+| enwik8 | Crown | 20,190,492 | 1.615239 |
+| enwik8 | XZ | 24,865,300 | 1.989224 |
+| enwik8 | Zstandard | 26,944,285 | 2.155543 |
+| enwik8 | BZIP2 | 29,008,817 | 2.320705 |
+| enwik8 | GZIP | 36,445,299 | 2.915624 |
+| enwik8 | Quant stream | 42,550,887 | 3.404071 |
+| enwik8 | Quant rooms | 42,946,121 | 3.435690 |
+| enwik8 | Raw framed | 100,000,057 | 8.000005 |
+| enwik9 prefix 10 MB | Crown | 2,171,131 | 1.736905 |
+| enwik9 prefix 10 MB | XZ | 2,721,336 | 2.177069 |
+| enwik9 prefix 10 MB | Quant stream | 4,711,136 | 3.768909 |
+| enwik9 prefix 10 MB | P-NP Omnibit | 34,971,749 | 27.977399 |
+| enwik9 partial | XZ | 213,370,956 | 1.706968 |
+| enwik9 partial | Zstandard | 235,328,997 | 1.882632 |
+| enwik9 partial | GZIP | 322,592,046 | 2.580736 |
+| enwik9 partial | Quant stream | 422,911,701 | 3.383294 |
+| enwik9 partial | Raw framed | 1,000,000,057 | 8.000000 |
+
+[enwik8 receipts](RESULT-ENWIK8-20261129.hbp) · [enwik9 prefix receipts](RESULT-ENWIK9-PREFIX-20261129.hbp) · [partial enwik9 receipts](RESULT-ENWIK9-PARTIAL-20261129.hbp).
+
+The public 10 GB GitRAM source acquired SHA-256 b7419346497fd83c3eb6db5069b6c5f001fd28f6ff3791bbb08c29cd21c6a729, distinct from historical enwik10. No full 10 GB score until ordered inverse fan-in passes.
+
+New [P-NP predictive gate](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/4) and [Brown Ledger residual gate](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/5) remain unaccepted experiments.
