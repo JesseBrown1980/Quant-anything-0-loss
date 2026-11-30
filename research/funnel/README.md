@@ -52,3 +52,16 @@ All scores count bytes of actual archives, not an address to retained data. BPC 
 The public 10 GB GitRAM source acquired SHA-256 b7419346497fd83c3eb6db5069b6c5f001fd28f6ff3791bbb08c29cd21c6a729, distinct from historical enwik10. No full 10 GB score until ordered inverse fan-in passes.
 
 New [P-NP predictive gate](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/4) and [Brown Ledger residual gate](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/5) remain unaccepted experiments.
+
+## P-NP predictive transfer: completed 95.8 MB cell (2026-11-30)
+
+[Hosted run 46342337874](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46342337874), completed job 141596660827; [exact receipt](RESULT-PNP-PREDICTIVE-95MB-20261130.hbp). Partial run snapshot: 1 MB and 10 MB cells and global fan-in not complete at extraction. All four arms restored the original 95,823,079-byte source hash 65775c95ba220e9cc45bf6f2e80ce2ab738a78e1bb89ed9dbfa29f8a5980835b with source removed before decoding; six negative controls passed. Original P-NP fit/predict/range/Omega functions are called in a test-only adapter, not a new native acceptance.
+
+| Arm | Archive bytes | BPC |
+|---|---:|---:|
+| identity-reset | 72,604,965 | 6.061585 |
+| identity-carry | 72,603,641 | 6.061474 |
+| omega-carry | 72,826,076 | 6.080045 |
+| xz | 22,842,780 | 1.907080 |
+
+Context carry saved 1,324 bytes versus same-model identity reset. Omega validation chose operator 12, but its held-out archive was 222,435 bytes larger than identity carry. All predictive arms lost substantially to the matched XZ control and previously verified original Crown archive (18,676,333 bytes on the same SHA). Preserve this NO_GAIN result; it does not establish trained model compression. The combined hard-residual/Brown/Crown gate is separate [PR #6](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/6), still pending. Context carry does not mean a single uninterrupted arithmetic interval or cross-worker predictor state.
