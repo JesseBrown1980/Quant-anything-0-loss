@@ -1,5 +1,10 @@
 # Quant anything, 0 loss
 
+## November 29 — hosted original-codec Funnel results
+
+[Verified results and exact receipts](research/funnel/README.md): all seven codecs reconstructed the authentic 95,823,079-byte enwik10 prefix exactly; Crown VC65 selected at 18,676,333 bytes including FNL1 framing (about 1.5593 BPC), versus XZ at 22,842,780 bytes. Six-source contest and original Hugging Face Path2/Mythos reverse controls also passed. The full new 10 GB GitRAM run and P-NP predictive extension remain pending; a retained-store address and shared-context selector are not standalone lossless compression.
+
+
 A working system for turning any body of data into a very small codex and bringing the body back exactly. It was
 discovered and directed by Jesse Daniel Brown. The master key, the kernel, the programs, the codexes and the GGUF bodies
 are all in this repository, so anyone can run it.
