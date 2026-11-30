@@ -120,3 +120,19 @@ Mode 11 saves 458 bytes (about 0.2085%) against its matched mode 10 control; jus
 [Brown complete fan-in 46344769330](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46344769330) passed all three jobs; [10 exact receipts](RESULT-BROWN-COMPLETE-20261130.hbp). Direct Crown wins both tested sizes; 10MB raw Crown 2049115 bytes versus compact Brown+Crown 8282223 bytes. Whole-source Brown preprocessing NO_GAIN on these sources.
 
 [Combined run 46347591934](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46347591934) completed 1MB cell 141613435120; [10 exact receipts](RESULT-COMBINED-1MB-20261130.hbp), including 30 mutation checks. Direct Crown 222251 bytes beats all transformed arms, including residual+Crown 244408 and Omega-residual-Brown-Crown 855033 bytes. 10MB and fan-in pending. These preprocessing results do not decide the separate predictive hierarchy at 1GB. Full 10GB remains suspended.
+
+## Full enwik9 depth tournament and strict integer gate — PASS (2026-11-30)
+
+[Full tournament 46348594785](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46348594785) passed all 12 jobs (source, five encoders, five fresh archive-only decoders, fan-in). [Five full results and 30 checkpoints](RESULT-ENWIK9-CROWN-FLOORS-20261130.hbp). Canonical enwik9 SHA-256 159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc. All archives restore exactly, one continuous stream per configuration, 26-bit context width, bounded match dictionary.
+
+| Active calibration floors | Archive bytes | BPC |
+|---|---:|---:|
+| 0 | 170037375 | 1.360299000 |
+| 256 | 169908189 | 1.359265512 |
+| 256 + 1024 | 169909019 | 1.359272152 |
+| 256 + 1024 + 4096 | 169905953 | 1.359247624 |
+| All four through 16384 | 169898306 | 1.359186448 |
+
+Four floors save 139069 bytes versus matched control; 9883 bytes versus single floor. Improvement is small, not monotone across every floor and checkpoint. Single floor is better at 250MB; four floors win at 500MB, 750MB and 1GB. Full tournament completed 08:02 UTC after source acquisition at 03:41 UTC, about 4h21m. Legacy source includes floating expressions, so this is reference evidence only, NOT strict integer-only full-scale acceptance.
+
+[Strict integer gate 46350707633](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46350707633) passed. [Three crate gates and seven exact archive receipts](RESULT-CROWN-INTEGER-GATE-20261130.hbp). Rust 1.81 Clippy forbids unsafe and float arithmetic, checked project source and emitted LLVM IR have no rejected float operations; integer replacement 19660, legacy reporting CLI removed. Seven archive hashes equal earlier 1MB reference. Scope is compiled project crates, not whole OS or standard library; full-scale strict run remains open. No speedup claimed. Next target: exact integer-native transition/address acceleration with measured archive parity, not another unchanged full-scale run. 10GB remains suspended.
