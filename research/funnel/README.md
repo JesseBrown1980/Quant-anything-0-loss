@@ -100,3 +100,23 @@ Best completed configuration 26-bit bounded match/no hierarchy 219709 bytes (1.7
 [Bounded-memory run 46346995417](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46346995417) completed all four jobs, including independent fan-in. [18 exact archive results](RESULT-CROWN-BOUNDED-COMPLETE-20261130.hbp) supersede partial 24/26-bit snapshot. Best verified 1MB configuration: 27-bit bounded match/no hierarchy, 219496 bytes (1.755968 BPC); 26-bit equivalent 219709 bytes (1.757672 BPC), with half main context-table allocation. Native wrapper baseline parity passed. Old four-floor frequency mixer loses on this small source; this is not evidence sufficient to reject the architecture at scale.
 
 Operator decision: small prefixes are correctness smoke tests; performance decision requires canonical full enwik9. [Full-stream depth experiment PR #10](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/10), [run 46348594785](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46348594785), compares repaired 26-bit bounded Crown with zero, one, two, three and four active calibrated Q-PRISM expert floors over the entire ordered billion-byte source. No source partition or state reset; checkpoints at 10/100/250/500/750/1000 MB. Fresh archive-only reverse jobs and fan-in required. [Calibrated mixer PR #9](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/9) smoke tests remain pending. No full enwik9 gain claimed yet. The public 10GB HOLD remains in force.
+
+## First calibrated Crown gain, Brown complete, full enwik9 active (2026-11-30)
+
+[Calibrated run 46348346936](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46348346936), completed 1MB cell 141615858008; [seven exact receipts and meters](RESULT-CROWN-CALIBRATED-1MB-20261130.hbp). Same authenticated historical enwik10 prefix and 26-bit table width. All seven archives restore exactly. 10MB cell and global fan-in pending at extraction.
+
+| Mode | Archive bytes | BPC |
+|---:|---:|---:|
+| 0 original | 222799 | 1.782392 |
+| 8 old frequency hierarchy | 223485 | 1.787880 |
+| 10 corrected bounded fallback | 219709 | 1.757672 |
+| 11 calibrated four floors | 219251 | 1.754008 |
+| 12 match-gated calibration | 219453 | 1.755624 |
+| 13 direct-byte routing | 219257 | 1.754056 |
+| 14 calibrated 256 floor | 219273 | 1.754184 |
+
+Mode 11 saves 458 bytes (about 0.2085%) against its matched mode 10 control; just 22 bytes against mode 14 and 6 bytes against direct-byte mode 13. No meaningful large-scale ranking yet. Expert state allocation 179200 bytes, shared decoder executable 3789560 bytes separately. This is a finite-precision causal calibration result, not proof of a compression guarantee or Hutter eligibility. All five full enwik9 depth encoders are active in [run 46348594785](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46348594785); authenticated source job passed. Live logs not accessible at this snapshot, so no full-stream score or checkpoint rank is reported.
+
+[Brown complete fan-in 46344769330](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46344769330) passed all three jobs; [10 exact receipts](RESULT-BROWN-COMPLETE-20261130.hbp). Direct Crown wins both tested sizes; 10MB raw Crown 2049115 bytes versus compact Brown+Crown 8282223 bytes. Whole-source Brown preprocessing NO_GAIN on these sources.
+
+[Combined run 46347591934](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46347591934) completed 1MB cell 141613435120; [10 exact receipts](RESULT-COMBINED-1MB-20261130.hbp), including 30 mutation checks. Direct Crown 222251 bytes beats all transformed arms, including residual+Crown 244408 and Omega-residual-Brown-Crown 855033 bytes. 10MB and fan-in pending. These preprocessing results do not decide the separate predictive hierarchy at 1GB. Full 10GB remains suspended.
