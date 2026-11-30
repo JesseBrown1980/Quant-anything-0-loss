@@ -77,3 +77,20 @@ Context carry saved 1,324 bytes versus same-model identity reset. Omega validati
 | 95823079 | 72604965 | 72603641 | 72826076 | 22842780 |
 
 Operator HOLD: [public 10GB run 46340956447](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46340956447) confirmed cancelled (21 cancelled jobs, one successful source job, no active jobs); [source branch PR #2](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/2) disables further source-stage execution. No full 10GB BPC. Prior verified historical prefix results preserved. New priority: [corrected match predictor and four-floor Q-PRISM hierarchy](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/7), then [bounded memory](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/8). No unverified new compression gains promoted. The [combined gate](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/6) required a filename correction and has not passed yet.
+
+## First memory-bounded Crown results and Brown NO_GAIN (2026-11-30)
+
+[Bounded run 46346995417](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46346995417), completed widths 24 and 26 only, [exact receipts](RESULT-CROWN-BOUNDED-PARTIAL-20261130.hbp). 12/12 archives restore the exact authenticated 1,000,000-byte historical enwik10 prefix (SHA a74116640350872f17ef8c9adbdf6940c221e3ccfae7f7599a3c88cd65837b05). Original compress() parity and 65,536 PRISM two-byte checks per cell passed. Width 27 and global fan-in remain pending at extraction.
+
+| Mode | Width 24 archive bytes | Width 26 archive bytes |
+|---|---:|---:|
+| Original match logic, no hierarchy | 224456 | 222799 |
+| Repaired unbounded match, no hierarchy | 220719 | 219722 |
+| Repaired unbounded match + four floors | 224602 | 223504 |
+| Bounded 2^20 + four floors | 224585 | 223485 |
+| Bounded 2^14 + four floors | 224412 | 223230 |
+| Bounded 2^20, no hierarchy | 220706 | 219709 |
+
+Best completed configuration 26-bit bounded match/no hierarchy 219709 bytes (1.757672 BPC). Compared to original same-width archive, saves 3090 bytes; compared to prior raw Crown 28-bit Brown-control archive 222251 bytes, saves 2542 bytes (framing differs slightly). The repaired unbounded match activates on 790488 symbols vs original zero, and the 2^20 table on 784621 symbols (activation counts, not correct prediction counts), rejecting one mismatched context. The naive hierarchy worsens both paired repaired controls; preserve this NO_GAIN. Main 26-bit context tables allocate 2617245696 bytes vs 10468982784 at 28 bits; 2^20 tagged table 8388608 bytes, not total measured process RSS. History remains unbounded. Full shared decoder binary is 3779744 bytes separately from archive; no Hutter eligibility or no-float certification asserted.
+
+[Brown run 46344769330](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46344769330) completed 1MB cell: [five results and 80 negative controls](RESULT-BROWN-1MB-20261130.hbp). Raw Crown 222251, raw XZ 276972, original slices+XZ 2180987, compact columns+XZ 822552, compact columns+Crown 825314 bytes. All restore exactly. No Brown preprocessing gain; likely loss of original byte/word context, not separately proven causal attribution. 10MB and fan-in pending. Combined and full-width hierarchy results not yet verified. 10GB remains suspended.
