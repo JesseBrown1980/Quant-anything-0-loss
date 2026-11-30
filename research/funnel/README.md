@@ -65,3 +65,15 @@ New [P-NP predictive gate](https://github.com/JesseBrown1980/Quant-Anything-0-lo
 | xz | 22,842,780 | 1.907080 |
 
 Context carry saved 1,324 bytes versus same-model identity reset. Omega validation chose operator 12, but its held-out archive was 222,435 bytes larger than identity carry. All predictive arms lost substantially to the matched XZ control and previously verified original Crown archive (18,676,333 bytes on the same SHA). Preserve this NO_GAIN result; it does not establish trained model compression. The combined hard-residual/Brown/Crown gate is separate [PR #6](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/6), still pending. Context carry does not mean a single uninterrupted arithmetic interval or cross-worker predictor state.
+
+## Complete predictive fan-in and full-scale HOLD (2026-11-30)
+
+[Run 46342337874](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46342337874) passed all four jobs including independent fan-in. [Twelve exact archive receipts](RESULT-PNP-PREDICTIVE-COMPLETE-20261130.hbp) supersede the prior partial snapshot. Same-model carry saves 13, 149 and 1324 bytes at 1MB, 10MB and 95.8MB respectively. Validation-selected Omega operator 12 loses to identity carry at every size. All three predictive archives lose to XZ; no standalone predictive gain. Preserve this negative result.
+
+| Source bytes | Identity reset | Identity carry | Omega carry | XZ |
+|---:|---:|---:|---:|---:|
+| 1000000 | 761570 | 761557 | 762703 | 276968 |
+| 10000000 | 7558940 | 7558791 | 7582236 | 2565984 |
+| 95823079 | 72604965 | 72603641 | 72826076 | 22842780 |
+
+Operator HOLD: [public 10GB run 46340956447](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/actions/runs/46340956447) confirmed cancelled (21 cancelled jobs, one successful source job, no active jobs); [source branch PR #2](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/2) disables further source-stage execution. No full 10GB BPC. Prior verified historical prefix results preserved. New priority: [corrected match predictor and four-floor Q-PRISM hierarchy](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/7), then [bounded memory](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/8). No unverified new compression gains promoted. The [combined gate](https://github.com/JesseBrown1980/Quant-Anything-0-loss-Clean/pull/6) required a filename correction and has not passed yet.
